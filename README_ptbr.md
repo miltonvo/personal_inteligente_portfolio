@@ -118,3 +118,7 @@
 🔗 **Veja o sistema em ação** ⬇️
 
 [![Assista ao vídeo](assets/thumb.png)](https://youtube.com/shorts/qRrZFqLbj1Q?feature=share)
+
+---
+
+📄 Case completo no site da MV Dev Solutions: [https://mvdevsolutions.com.br/projetos/personal-inteligente](https://mvdevsolutions.com.br/projetos/personal-inteligente)

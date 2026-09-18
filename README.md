@@ -118,3 +118,7 @@
 🔗 **Watch the system in action** ⬇️
 
 [![Watch the video](assets/thumb.png)](https://youtube.com/shorts/qRrZFqLbj1Q?feature=share)
+
+---
+
+📄 Full case study on the MV Dev Solutions website: [https://mvdevsolutions.com.br/en/projects/personal-inteligente-ai-powered-fitness-platform](https://mvdevsolutions.com.br/en/projects/personal-inteligente-ai-powered-fitness-platform)
